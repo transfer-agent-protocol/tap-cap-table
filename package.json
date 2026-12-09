@@ -57,16 +57,16 @@
     ],
     "devDependencies": {
         "@eslint/js": "^9.39.5",
-        "@types/node": "^26.6.6",
+        "@types/node": "^26.6.11",
         "eslint": "^9.37.0",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-import": "^2.32.0",
-        "globals": "^17.14.0",
+        "globals": "^17.15.0",
         "husky": "^9.1.7",
-        "lint-staged": "^17.6.0",
-        "prettier": "^3.9.10",
+        "lint-staged": "^17.7.0",
+        "prettier": "^3.10.2",
         "solhint": "^6.2.5",
         "typescript": "^5.3.3",
-        "typescript-eslint": "^8.72.2"
+        "typescript-eslint": "^8.74.0"
     }
 }
