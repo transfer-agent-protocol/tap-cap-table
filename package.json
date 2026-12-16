@@ -42,12 +42,12 @@
         "@tap/units": "workspace:*",
         "ajv": "^8.20.0",
         "ajv-formats": "^3.0.1",
-        "dotenv": "^18.0.4",
+        "dotenv": "^18.0.10",
         "ethers": "^6.17.0",
         "express": "^4.22.3",
-        "mongoose": "^9.12.1",
+        "mongoose": "^9.13.4",
         "p-retry": "^8.0.1",
-        "tsx": "^4.23.15",
+        "tsx": "^4.23.16",
         "uuid": "^14.0.3"
     },
     "browserslist": [
